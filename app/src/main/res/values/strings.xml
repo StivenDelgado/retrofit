@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Pokédex</string>
+    <string name="error_generic">No se pudo cargar la lista de Pokémon.</string>
+    <string name="retry">Reintentar</string>
+    <string name="loading_content">Cargando...</string>
+    <string name="empty_state">No hay Pokémon disponibles.</string>
+    <string name="pokedex_title">Pokédex</string>
+</resources>
